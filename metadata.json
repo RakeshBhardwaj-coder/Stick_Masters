@@ -1,0 +1,6 @@
+{
+  "name": "Kuroblade",
+  "description": "Cinematic mouse-only 2D stickman fighting action game on a dusk sci-fi rooftop with automatic multi-style progression, ground-stick physics, and mid-air ragdoll juggling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
